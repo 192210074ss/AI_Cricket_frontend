@@ -620,3 +620,5 @@ If your computer's IP is 192.168.0.105, change line 18 to:
 - Modular architecture for easy maintenance and updates
 
 This setup guide provides everything needed to run the AI Cricket Performance App from development through testing on real devices with full backend connectivity.
+#   A I _ C r i c k e t _ f r o n t e n d  
+ 
